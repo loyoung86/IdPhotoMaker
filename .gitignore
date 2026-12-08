@@ -1,0 +1,36 @@
+# 本地构建产物
+build/
+**/build/
+.hvigor/
+.cxx/
+.preview/
+.test/
+captures/
+
+# 依赖
+node_modules/
+oh_modules/
+
+# IDE 与系统文件
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 签名材料（严禁上传）
+signing/
+*.p12
+*.csr
+*.cer
+*.p7b
+*.keystore
+
+# 安装包产物
+*.app
+*.hap
+*.hsp
+*.har
+
+# 本机隐私配置
+local.properties
+*.local.json5

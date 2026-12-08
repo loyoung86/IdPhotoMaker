@@ -1,0 +1,12 @@
+{
+  "modelVersion": "5.0.0",
+  "dependencies": {},
+  "execution": {
+    "parallel": true
+  },
+  "logging": {
+    "level": "info"
+  },
+  "debugging": {},
+  "nodeOptions": {}
+}

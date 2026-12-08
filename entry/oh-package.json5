@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "证件照制作入口模块",
+  "main": "",
+  "author": "lulu",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

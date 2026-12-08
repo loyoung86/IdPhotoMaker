@@ -1,0 +1,5 @@
+# 混淆规则（release 构建启用）
+-keep-file-name
+-enable-property-obfuscation
+-enable-toplevel-obfuscation
+-enable-filename-obfuscation
